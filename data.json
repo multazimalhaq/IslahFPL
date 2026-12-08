@@ -3,7 +3,7 @@
     "id": 754071,
     "name": "Islah League",
     "season": "2026/27",
-    "lastUpdated": "2026-12-07T07:32:05.902Z"
+    "lastUpdated": "2026-12-08T01:43:20.181Z"
   },
   "events": [
     {
@@ -173,7 +173,8 @@
     10,
     11,
     12,
-    13
+    13,
+    14
   ],
   "managers": [
     {
@@ -282,14 +283,14 @@
       "manager": "Multazim Alhaq"
     },
     {
-      "entry": 8477463,
-      "team": "Maju Jaya",
-      "manager": "Abdurrahman adiy"
-    },
-    {
       "entry": 7971869,
       "team": "Pick Me Up",
       "manager": "Hasbi Rifasakti"
+    },
+    {
+      "entry": 8477463,
+      "team": "Maju Jaya",
+      "manager": "Abdurrahman adiy"
     },
     {
       "entry": 1838776,
@@ -332,9 +333,9 @@
       "manager": "faris azim"
     },
     {
-      "entry": 3623417,
-      "team": "Kasreng Beu",
-      "manager": "Syu'bah Ishmatullah"
+      "entry": 2676652,
+      "team": "Miftah's Team",
+      "manager": "Miftah Tegar"
     },
     {
       "entry": 715380,
@@ -342,9 +343,9 @@
       "manager": "Miftah Faridl"
     },
     {
-      "entry": 2676652,
-      "team": "Miftah's Team",
-      "manager": "Miftah Tegar"
+      "entry": 3623417,
+      "team": "Kasreng Beu",
+      "manager": "Syu'bah Ishmatullah"
     },
     {
       "entry": 1848061,
@@ -494,7 +495,7 @@
       "11": 40,
       "12": 58,
       "13": 30,
-      "14": 38
+      "14": 40
     },
     "720103": {
       "1": 55,
@@ -622,7 +623,7 @@
       "11": 37,
       "12": 40,
       "13": 43,
-      "14": 40
+      "14": 48
     },
     "2678390": {
       "1": 58,
@@ -942,7 +943,7 @@
       "11": 49,
       "12": 51,
       "13": 39,
-      "14": 44
+      "14": 50
     },
     "8477463": {
       "1": 54,
