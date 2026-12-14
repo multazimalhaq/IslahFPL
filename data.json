@@ -3,7 +3,7 @@
     "id": 754071,
     "name": "Islah League",
     "season": "2026/27",
-    "lastUpdated": "2026-12-13T12:55:09.765Z"
+    "lastUpdated": "2026-12-14T07:35:40.116Z"
   },
   "events": [
     {
@@ -188,6 +188,11 @@
       "manager": "Sulthan Alkatiri"
     },
     {
+      "entry": 4746517,
+      "team": "kadalnyungsep",
+      "manager": "Salman Syihabul"
+    },
+    {
       "entry": 7501986,
       "team": "Goal Diggers",
       "manager": "Muhammad Abiyyu Ilyas"
@@ -196,16 +201,6 @@
       "entry": 1854266,
       "team": "Hattrick Hotties",
       "manager": "Fatah Ishaq"
-    },
-    {
-      "entry": 3204276,
-      "team": "La Fee Verte FC",
-      "manager": "Akid Abdussalam"
-    },
-    {
-      "entry": 4746517,
-      "team": "kadalnyungsep",
-      "manager": "Salman Syihabul"
     },
     {
       "entry": 46579,
@@ -218,14 +213,14 @@
       "manager": "Hassan Musthafa"
     },
     {
-      "entry": 7573068,
-      "team": "Antasena FC",
-      "manager": "Muhammad Rizqi Az Zayyad"
+      "entry": 5138718,
+      "team": "minaminu’s fc",
+      "manager": "Elsyaif Aminullah"
     },
     {
-      "entry": 3257881,
-      "team": "Title Rice",
-      "manager": "Shidiq Muhammad"
+      "entry": 3204276,
+      "team": "La Fee Verte FC",
+      "manager": "Akid Abdussalam"
     },
     {
       "entry": 386731,
@@ -238,19 +233,19 @@
       "manager": "Shiba Inu"
     },
     {
+      "entry": 3257881,
+      "team": "Title Rice",
+      "manager": "Shidiq Muhammad"
+    },
+    {
+      "entry": 7573068,
+      "team": "Antasena FC",
+      "manager": "Muhammad Rizqi Az Zayyad"
+    },
+    {
       "entry": 720103,
       "team": "pancongbalap",
       "manager": "buki bukan"
-    },
-    {
-      "entry": 5138718,
-      "team": "minaminu’s fc",
-      "manager": "Elsyaif Aminullah"
-    },
-    {
-      "entry": 2678390,
-      "team": "Aksara",
-      "manager": "Nuha F"
     },
     {
       "entry": 7560538,
@@ -258,24 +253,9 @@
       "manager": "Fathurrohman Hammam"
     },
     {
-      "entry": 2463125,
-      "team": "New Coral FC",
-      "manager": "Hanzo GM"
-    },
-    {
-      "entry": 7467749,
-      "team": "Bungong Jeumpa",
-      "manager": "Arik Muharrik"
-    },
-    {
-      "entry": 3052973,
-      "team": "siammal",
-      "manager": "muammal hamidy"
-    },
-    {
-      "entry": 4656762,
-      "team": "MAMPRANK FC",
-      "manager": "Zaidan Izzatulhaq Aljundi"
+      "entry": 2678390,
+      "team": "Aksara",
+      "manager": "Nuha F"
     },
     {
       "entry": 7971869,
@@ -283,14 +263,29 @@
       "manager": "Hasbi Rifasakti"
     },
     {
+      "entry": 4656762,
+      "team": "MAMPRANK FC",
+      "manager": "Zaidan Izzatulhaq Aljundi"
+    },
+    {
+      "entry": 2463125,
+      "team": "New Coral FC",
+      "manager": "Hanzo GM"
+    },
+    {
       "entry": 3623867,
       "team": "Jimboy",
       "manager": "Multazim Alhaq"
     },
     {
-      "entry": 1838776,
-      "team": "KING EMYU",
-      "manager": "Aep Muhaemin"
+      "entry": 3052973,
+      "team": "siammal",
+      "manager": "muammal hamidy"
+    },
+    {
+      "entry": 7467749,
+      "team": "Bungong Jeumpa",
+      "manager": "Arik Muharrik"
     },
     {
       "entry": 6194119,
@@ -298,9 +293,9 @@
       "manager": "sabiq chaerulanam"
     },
     {
-      "entry": 6797821,
-      "team": "SAKIP FC",
-      "manager": "Muhammad Tsaqif Fikry"
+      "entry": 117245,
+      "team": "PUNDIDUDEDOT",
+      "manager": "Hanif Kasyfillah"
     },
     {
       "entry": 8477463,
@@ -308,9 +303,14 @@
       "manager": "Abdurrahman adiy"
     },
     {
-      "entry": 1845265,
-      "team": "Hiliwir Idrocq",
-      "manager": "Agung Maٰruf"
+      "entry": 1838776,
+      "team": "KING EMYU",
+      "manager": "Aep Muhaemin"
+    },
+    {
+      "entry": 6797821,
+      "team": "SAKIP FC",
+      "manager": "Muhammad Tsaqif Fikry"
     },
     {
       "entry": 4905253,
@@ -318,14 +318,14 @@
       "manager": "Daudi Fathan"
     },
     {
+      "entry": 1845265,
+      "team": "Hiliwir Idrocq",
+      "manager": "Agung Maٰruf"
+    },
+    {
       "entry": 5126129,
       "team": "Arah Timur",
       "manager": "Faishal Fajari"
-    },
-    {
-      "entry": 117245,
-      "team": "PUNDIDUDEDOT",
-      "manager": "Hanif Kasyfillah"
     },
     {
       "entry": 2676652,
@@ -333,19 +333,14 @@
       "manager": "Miftah Tegar"
     },
     {
-      "entry": 715380,
-      "team": "Army of the Pitch",
-      "manager": "Miftah Faridl"
-    },
-    {
-      "entry": 1848061,
-      "team": "Sepupu Amorim",
-      "manager": "Aziz Gratama"
-    },
-    {
       "entry": 238148,
       "team": "Jangan dilihat",
       "manager": "faris azim"
+    },
+    {
+      "entry": 715380,
+      "team": "Army of the Pitch",
+      "manager": "Miftah Faridl"
     },
     {
       "entry": 3623417,
@@ -353,14 +348,19 @@
       "manager": "Syu'bah Ishmatullah"
     },
     {
-      "entry": 1725146,
-      "team": "Arkhytekz",
-      "manager": "Muhammad Farihin"
+      "entry": 1848061,
+      "team": "Sepupu Amorim",
+      "manager": "Aziz Gratama"
     },
     {
       "entry": 3661046,
       "team": "Homingworm",
       "manager": "H. Islah"
+    },
+    {
+      "entry": 1725146,
+      "team": "Arkhytekz",
+      "manager": "Muhammad Farihin"
     },
     {
       "entry": 10265003,
@@ -384,7 +384,7 @@
       "12": 53,
       "13": 53,
       "14": 35,
-      "15": 18
+      "15": 55
     },
     "83181": {
       "1": 56,
@@ -401,7 +401,7 @@
       "12": 47,
       "13": 63,
       "14": 44,
-      "15": 28
+      "15": 69
     },
     "85270": {
       "1": 61,
@@ -418,7 +418,7 @@
       "12": 53,
       "13": 47,
       "14": 75,
-      "15": 33
+      "15": 76
     },
     "117245": {
       "1": 46,
@@ -435,7 +435,7 @@
       "12": 60,
       "13": 35,
       "14": 44,
-      "15": 26
+      "15": 94
     },
     "134863": {
       "1": 56,
@@ -452,7 +452,7 @@
       "12": 63,
       "13": 45,
       "14": 55,
-      "15": 23
+      "15": 48
     },
     "238148": {
       "1": 64,
@@ -469,7 +469,7 @@
       "12": 37,
       "13": 40,
       "14": 42,
-      "15": 8
+      "15": 68
     },
     "386731": {
       "1": 60,
@@ -486,7 +486,7 @@
       "12": 64,
       "13": 48,
       "14": 36,
-      "15": 18
+      "15": 52
     },
     "715380": {
       "1": 49,
@@ -503,7 +503,7 @@
       "12": 58,
       "13": 30,
       "14": 40,
-      "15": 16
+      "15": 48
     },
     "720103": {
       "1": 55,
@@ -520,7 +520,7 @@
       "12": 51,
       "13": 44,
       "14": 33,
-      "15": 20
+      "15": 41
     },
     "1725146": {
       "1": 61,
@@ -537,7 +537,7 @@
       "12": 50,
       "13": 41,
       "14": 39,
-      "15": 16
+      "15": 29
     },
     "1838776": {
       "1": 54,
@@ -554,7 +554,7 @@
       "12": 45,
       "13": 45,
       "14": 52,
-      "15": 27
+      "15": 50
     },
     "1845265": {
       "1": 55,
@@ -571,7 +571,7 @@
       "12": 45,
       "13": 37,
       "14": 34,
-      "15": 17
+      "15": 43
     },
     "1848061": {
       "1": 40,
@@ -588,7 +588,7 @@
       "12": 59,
       "13": 47,
       "14": 48,
-      "15": 37
+      "15": 56
     },
     "1854266": {
       "1": 43,
@@ -605,7 +605,7 @@
       "12": 66,
       "13": 51,
       "14": 52,
-      "15": 34
+      "15": 66
     },
     "2463125": {
       "1": 41,
@@ -622,7 +622,7 @@
       "12": 51,
       "13": 56,
       "14": 39,
-      "15": 23
+      "15": 59
     },
     "2676652": {
       "1": 51,
@@ -639,7 +639,7 @@
       "12": 40,
       "13": 43,
       "14": 48,
-      "15": 22
+      "15": 79
     },
     "2678390": {
       "1": 58,
@@ -656,7 +656,7 @@
       "12": 52,
       "13": 63,
       "14": 43,
-      "15": 37
+      "15": 64
     },
     "3052973": {
       "1": 48,
@@ -673,7 +673,7 @@
       "12": 57,
       "13": 53,
       "14": 59,
-      "15": 17
+      "15": 42
     },
     "3204276": {
       "1": 51,
@@ -690,7 +690,7 @@
       "12": 66,
       "13": 85,
       "14": 46,
-      "15": 29
+      "15": 50
     },
     "3257881": {
       "1": 63,
@@ -707,7 +707,7 @@
       "12": 44,
       "13": 54,
       "14": 51,
-      "15": 20
+      "15": 47
     },
     "3623417": {
       "1": 47,
@@ -724,7 +724,7 @@
       "12": 48,
       "13": 50,
       "14": 43,
-      "15": 8
+      "15": 49
     },
     "3623791": {
       "1": 44,
@@ -741,7 +741,7 @@
       "12": 51,
       "13": 48,
       "14": 38,
-      "15": 33
+      "15": 67
     },
     "3623867": {
       "1": 32,
@@ -758,7 +758,7 @@
       "12": 57,
       "13": 54,
       "14": 51,
-      "15": 24
+      "15": 65
     },
     "3661046": {
       "1": 47,
@@ -775,7 +775,7 @@
       "12": 73,
       "13": 41,
       "14": 61,
-      "15": 12
+      "15": 68
     },
     "4656762": {
       "1": 54,
@@ -792,7 +792,7 @@
       "12": 45,
       "13": 42,
       "14": 41,
-      "15": 21
+      "15": 63
     },
     "4746517": {
       "1": 55,
@@ -809,7 +809,7 @@
       "12": 45,
       "13": 55,
       "14": 69,
-      "15": 10
+      "15": 69
     },
     "4905253": {
       "1": 60,
@@ -826,7 +826,7 @@
       "12": 35,
       "13": 52,
       "14": 41,
-      "15": 34
+      "15": 70
     },
     "5126129": {
       "1": 55,
@@ -843,7 +843,7 @@
       "12": 49,
       "13": 39,
       "14": 69,
-      "15": 18
+      "15": 53
     },
     "5138718": {
       "1": 47,
@@ -860,7 +860,7 @@
       "12": 47,
       "13": 44,
       "14": 34,
-      "15": 21
+      "15": 84
     },
     "6194119": {
       "1": 39,
@@ -877,7 +877,7 @@
       "12": 46,
       "13": 40,
       "14": 59,
-      "15": 22
+      "15": 69
     },
     "6797821": {
       "1": 45,
@@ -894,7 +894,7 @@
       "12": 47,
       "13": 40,
       "14": 45,
-      "15": 22
+      "15": 55
     },
     "7467749": {
       "1": 50,
@@ -911,7 +911,7 @@
       "12": 49,
       "13": 52,
       "14": 48,
-      "15": 34
+      "15": 50
     },
     "7501986": {
       "1": 55,
@@ -928,7 +928,7 @@
       "12": 60,
       "13": 38,
       "14": 63,
-      "15": 27
+      "15": 37
     },
     "7560538": {
       "1": 42,
@@ -945,7 +945,7 @@
       "12": 35,
       "13": 45,
       "14": 36,
-      "15": 24
+      "15": 61
     },
     "7573068": {
       "1": 57,
@@ -962,7 +962,7 @@
       "12": 48,
       "13": 49,
       "14": 47,
-      "15": 28
+      "15": 48
     },
     "7971869": {
       "1": 58,
@@ -979,7 +979,7 @@
       "12": 51,
       "13": 39,
       "14": 50,
-      "15": 27
+      "15": 79
     },
     "8477463": {
       "1": 54,
@@ -996,7 +996,7 @@
       "12": 63,
       "13": 29,
       "14": 53,
-      "15": 9
+      "15": 47
     },
     "10265003": {
       "3": 32,
@@ -1011,7 +1011,7 @@
       "12": 46,
       "13": 57,
       "14": 47,
-      "15": 17
+      "15": 36
     }
   }
 }
