@@ -3,7 +3,7 @@
     "id": 754071,
     "name": "Islah League",
     "season": "2026/27",
-    "lastUpdated": "2026-12-19T11:46:15.955Z"
+    "lastUpdated": "2026-12-19T16:50:47.096Z"
   },
   "events": [
     {
@@ -189,54 +189,9 @@
       "manager": "Sulthan Alkatiri"
     },
     {
-      "entry": 7501986,
-      "team": "Goal Diggers",
-      "manager": "Muhammad Abiyyu Ilyas"
-    },
-    {
-      "entry": 4746517,
-      "team": "kadalnyungsep",
-      "manager": "Salman Syihabul"
-    },
-    {
-      "entry": 1854266,
-      "team": "Hattrick Hotties",
-      "manager": "Fatah Ishaq"
-    },
-    {
-      "entry": 46579,
-      "team": "Summarecon City",
-      "manager": "babar bener"
-    },
-    {
-      "entry": 83181,
-      "team": "FPL Modal Firasat",
-      "manager": "Hassan Musthafa"
-    },
-    {
-      "entry": 386731,
-      "team": "Anxious Saturday",
-      "manager": "Syahr Ghaffari"
-    },
-    {
-      "entry": 3257881,
-      "team": "Title Rice",
-      "manager": "Shidiq Muhammad"
-    },
-    {
-      "entry": 5138718,
-      "team": "minaminu’s fc",
-      "manager": "Elsyaif Aminullah"
-    },
-    {
       "entry": 3204276,
       "team": "La Fee Verte FC",
       "manager": "Akid Abdussalam"
-    },
-    {
-      "entry": 7573068,
-      "team": "Antasena FC",
-      "manager": "Muhammad Rizqi Az Zayyad"
     },
     {
       "entry": 3623791,
@@ -244,24 +199,49 @@
       "manager": "Shiba Inu"
     },
     {
-      "entry": 720103,
-      "team": "pancongbalap",
-      "manager": "buki bukan"
+      "entry": 83181,
+      "team": "FPL Modal Firasat",
+      "manager": "Hassan Musthafa"
     },
     {
-      "entry": 7560538,
-      "team": "Saud",
-      "manager": "Fathurrohman Hammam"
+      "entry": 1854266,
+      "team": "Hattrick Hotties",
+      "manager": "Fatah Ishaq"
     },
     {
-      "entry": 7971869,
-      "team": "Pick Me Up",
-      "manager": "Hasbi Rifasakti"
+      "entry": 4746517,
+      "team": "kadalnyungsep",
+      "manager": "Salman Syihabul"
     },
     {
-      "entry": 2463125,
-      "team": "New Coral FC",
-      "manager": "Hanzo GM"
+      "entry": 7501986,
+      "team": "Goal Diggers",
+      "manager": "Muhammad Abiyyu Ilyas"
+    },
+    {
+      "entry": 386731,
+      "team": "Anxious Saturday",
+      "manager": "Syahr Ghaffari"
+    },
+    {
+      "entry": 46579,
+      "team": "Summarecon City",
+      "manager": "babar bener"
+    },
+    {
+      "entry": 7573068,
+      "team": "Antasena FC",
+      "manager": "Muhammad Rizqi Az Zayyad"
+    },
+    {
+      "entry": 5138718,
+      "team": "minaminu’s fc",
+      "manager": "Elsyaif Aminullah"
+    },
+    {
+      "entry": 3257881,
+      "team": "Title Rice",
+      "manager": "Shidiq Muhammad"
     },
     {
       "entry": 3623867,
@@ -269,9 +249,14 @@
       "manager": "Multazim Alhaq"
     },
     {
-      "entry": 2678390,
-      "team": "Aksara",
-      "manager": "Nuha F"
+      "entry": 720103,
+      "team": "pancongbalap",
+      "manager": "buki bukan"
+    },
+    {
+      "entry": 7971869,
+      "team": "Pick Me Up",
+      "manager": "Hasbi Rifasakti"
     },
     {
       "entry": 4656762,
@@ -279,14 +264,24 @@
       "manager": "Zaidan Izzatulhaq Aljundi"
     },
     {
+      "entry": 2678390,
+      "team": "Aksara",
+      "manager": "Nuha F"
+    },
+    {
+      "entry": 2463125,
+      "team": "New Coral FC",
+      "manager": "Hanzo GM"
+    },
+    {
+      "entry": 7560538,
+      "team": "Saud",
+      "manager": "Fathurrohman Hammam"
+    },
+    {
       "entry": 3052973,
       "team": "siammal",
       "manager": "muammal hamidy"
-    },
-    {
-      "entry": 6194119,
-      "team": "PB Squad",
-      "manager": "sabiq chaerulanam"
     },
     {
       "entry": 7467749,
@@ -294,24 +289,14 @@
       "manager": "Arik Muharrik"
     },
     {
+      "entry": 6194119,
+      "team": "PB Squad",
+      "manager": "sabiq chaerulanam"
+    },
+    {
       "entry": 1838776,
       "team": "KING EMYU",
       "manager": "Aep Muhaemin"
-    },
-    {
-      "entry": 8477463,
-      "team": "Maju Jaya",
-      "manager": "Abdurrahman adiy"
-    },
-    {
-      "entry": 117245,
-      "team": "PUNDIDUDEDOT",
-      "manager": "Hanif Kasyfillah"
-    },
-    {
-      "entry": 6797821,
-      "team": "SAKIP FC",
-      "manager": "Muhammad Tsaqif Fikry"
     },
     {
       "entry": 4905253,
@@ -319,14 +304,24 @@
       "manager": "Daudi Fathan"
     },
     {
-      "entry": 2676652,
-      "team": "Miftah's Team",
-      "manager": "Miftah Tegar"
+      "entry": 117245,
+      "team": "PUNDIDUDEDOT",
+      "manager": "Hanif Kasyfillah"
     },
     {
       "entry": 5126129,
       "team": "Arah Timur",
       "manager": "Faishal Fajari"
+    },
+    {
+      "entry": 6797821,
+      "team": "SAKIP FC",
+      "manager": "Muhammad Tsaqif Fikry"
+    },
+    {
+      "entry": 8477463,
+      "team": "Maju Jaya",
+      "manager": "Abdurrahman adiy"
     },
     {
       "entry": 1845265,
@@ -337,6 +332,11 @@
       "entry": 238148,
       "team": "Jangan dilihat",
       "manager": "faris azim"
+    },
+    {
+      "entry": 2676652,
+      "team": "Miftah's Team",
+      "manager": "Miftah Tegar"
     },
     {
       "entry": 3623417,
