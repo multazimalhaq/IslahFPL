@@ -3,7 +3,7 @@
     "id": 754071,
     "name": "Islah League",
     "season": "2026/27",
-    "lastUpdated": "2027-01-02T05:41:26.114Z"
+    "lastUpdated": "2027-01-02T13:23:25.756Z"
   },
   "events": [
     {
@@ -277,14 +277,14 @@
       "manager": "Hasbi Rifasakti"
     },
     {
-      "entry": 5126129,
-      "team": "Arah Timur",
-      "manager": "Faishal Fajari"
-    },
-    {
       "entry": 3052973,
       "team": "siammal",
       "manager": "muammal hamidy"
+    },
+    {
+      "entry": 5126129,
+      "team": "Arah Timur",
+      "manager": "Faishal Fajari"
     },
     {
       "entry": 1845265,
@@ -297,24 +297,24 @@
       "manager": "Hanzo GM"
     },
     {
-      "entry": 7467749,
-      "team": "Bungong Jeumpa",
-      "manager": "Arik Muharrik"
-    },
-    {
       "entry": 117245,
       "team": "PUNDIDUDEDOT",
       "manager": "Hanif Kasyfillah"
     },
     {
-      "entry": 7560538,
-      "team": "Saud",
-      "manager": "Fathurrohman Hammam"
+      "entry": 7467749,
+      "team": "Bungong Jeumpa",
+      "manager": "Arik Muharrik"
     },
     {
       "entry": 4905253,
       "team": "LT squad",
       "manager": "Daudi Fathan"
+    },
+    {
+      "entry": 7560538,
+      "team": "Saud",
+      "manager": "Fathurrohman Hammam"
     },
     {
       "entry": 6797821,
@@ -337,14 +337,14 @@
       "manager": "faris azim"
     },
     {
-      "entry": 1838776,
-      "team": "KING EMYU",
-      "manager": "Aep Muhaemin"
-    },
-    {
       "entry": 3661046,
       "team": "Homingworm",
       "manager": "H. Islah"
+    },
+    {
+      "entry": 1838776,
+      "team": "KING EMYU",
+      "manager": "Aep Muhaemin"
     },
     {
       "entry": 3623417,
